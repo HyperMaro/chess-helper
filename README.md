@@ -2,7 +2,7 @@
 
 Шахматный помощник для игры в браузере. Сайт публикуется через GitHub Pages.
 
-**Сайт:** https://HyperMaro.github.io/chess-helper/
+**Сайт:** https://hypermaro.github.io/chess-helper/
 
 В корне репозитория ожидаются `index.html` и `stockfish-19-asm.js`. Эти файлы добавит владелец проекта.
 
